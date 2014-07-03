@@ -4,14 +4,14 @@
 # -*- encoding: utf-8 -*-
 
 Gem::Specification.new do |s|
-  s.name = "ctreatma-rails_sql_views"
-  s.version = "0.9.1"
+  s.name = "pmacs-rails_sql_views"
+  s.version = "0.9.2"
 
   s.required_rubygems_version = Gem::Requirement.new(">= 0") if s.respond_to? :required_rubygems_version=
-  s.authors = ["Charles Treatman", "Anthony Eden"]
-  s.date = "2012-04-12"
+  s.authors = ["Charles Treatman", "Anthony Eden", "Greg Barendt", "Raj Iyengar"]
+  s.date = "2013-09-20"
   s.description = "Adds support for using SQL views within ActiveRecord"
-  s.email = "charles.treatman@gmail.com"
+  s.email = ["barendt@mail.med.upenn.edu", "rgi@mail.med.upenn.edu"]
   s.extra_rdoc_files = [
     "LICENSE",
     "README",
@@ -23,7 +23,7 @@ Gem::Specification.new do |s|
     "Rakefile",
     "lib/active_record/view.rb",
     "lib/core_ext/module.rb",
-    "lib/ctreatma-rails_sql_views.rb",
+    "lib/pmacs-rails_sql_views.rb",
     "lib/rails_sql_views/connection_adapters/abstract/schema_definitions.rb",
     "lib/rails_sql_views/connection_adapters/abstract/schema_statements.rb",
     "lib/rails_sql_views/connection_adapters/abstract_adapter.rb",
@@ -36,13 +36,14 @@ Gem::Specification.new do |s|
     "lib/rails_sql_views/connection_adapters/postgresql_adapter.rb.orig",
     "lib/rails_sql_views/connection_adapters/sqlite_adapter.rb",
     "lib/rails_sql_views/connection_adapters/sqlserver_adapter.rb",
+    "lib/rails_sql_views/migration/command_recorder.rb",
     "lib/rails_sql_views/loader.rb",
     "lib/rails_sql_views/schema_dumper.rb",
     "lib/rails_sql_views/version.rb"
   ]
-  s.homepage = "http://github.com/ctreatma/rails_sql_views"
+  s.homepage = "http://github.com/pmacs/rails_sql_views"
   s.require_paths = ["lib"]
-  s.rubygems_version = "1.8.21"
+  s.rubygems_version = "1.8.24"
   s.summary = "Library which adds SQL Views to ActiveRecord."
 
   if s.respond_to? :specification_version then
